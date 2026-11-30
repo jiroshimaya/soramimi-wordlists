@@ -336,7 +336,7 @@ YouTuberは `youtuber.csv`、VTuberは `vtuber.csv` から個別に選択でき�
 | 列 | 意味 |
 |---|---|
 | verified | 実在人名リスト、Web NDL Authorities、Wikidataの人物姓、またはレビュー済み人物ページで同じ表記と読みを確認できたか(`yes`/`no`) |
-| rank | 取得済みのJpon 2000年版掲載地域における、名字別の暫定掲載単位順位 |
+| rank | 2000年版電話帳の取得済み範囲に基づく名字別掲載数の参考順位。 |
 | listing_units | 同じ名字・電話番号の掲載を1単位として重複除去した件数。電話番号欠損時は掲載行単位 |
 | strict_rows | 氏名の厳格判定を通過した元掲載行数 |
 | regions | その名字を観測した町域数 |
